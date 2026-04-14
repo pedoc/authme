@@ -10,6 +10,6 @@ repository = "https://github.com/Levminer/authme/tree/dev/core/crates/google_aut
 base32 = "0.4.0"
 base64 = "0.21.0"
 urlencoding = "2.1.2"
-protobuf = { version = "2" }
+protobuf = { version = "3" }
 serde_json = { version = "1"}
 serde = {version = "1", features = ["derive"] }
